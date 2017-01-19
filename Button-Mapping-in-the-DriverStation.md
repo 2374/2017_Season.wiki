@@ -1,4 +1,4 @@
-****Logitech Controller:****
+**Logitech Controller:**
 
 Button 1 = 1 (Left button of right-side button set)
 
