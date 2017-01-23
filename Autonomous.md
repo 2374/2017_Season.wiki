@@ -1,0 +1,24 @@
+ALL NUMBERS HERE ARE PLACEHOLDERS  
+
+
+Center Position  
+    Use camera to determine angle to target  
+    If right area is larger than left area  
+        Use PID loop to activate right drivetrain until the right and left areas are equal  
+    If left area is larger than right area  
+        Use PID loop to activate left drivetrain until the right and left areas are equal  
+    When left and right areas are equal  
+        Use camera to determine horizontal distance from gear (the center of the image) to peg (the target center)  
+            If gear is to the left of the peg (distance is negative)  
+                Set belt motor to quarter power until distance is 0  
+            If gear is to the right of the peg (distance is positive)
+                Set belt motor to -quarter power until distance is 0
+            When horizontal distance between gear and peg is 0  
+                Use camera to determine distance from robot to target  
+                Use PID loop to activate left and right drivetrain until the distance is 0  
+                Use open grabber command to release gear
+                Set right and left drivetrain to -1 for 2 feet (use encoder counts to measure distance)  
+                Use PID loop to activate left drivetrain until robot has turned 90 degrees (-90 degrees for  
+                Set right and left drivetrain to 1 for 3 feet  
+                Use PID loop to activate right drivetrain until robot has turned -90 degrees  
+                Set right and left drivetrain to 1 for 
