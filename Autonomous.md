@@ -2,7 +2,7 @@ ALL NUMBERS HERE ARE PLACEHOLDERS
 
 
 Center Position  
-    Use camera to determine angle to target  
+####Use camera to determine angle to target  
     If right area is larger than left area  
         Use PID loop to activate right drivetrain until the right and left areas are equal  
     If left area is larger than right area  
@@ -18,7 +18,7 @@ Center Position
                 Use PID loop to activate left and right drivetrain until the distance is 0  
                 Use open grabber command to release gear
                 Set right and left drivetrain to -1 for 2 feet (use encoder counts to measure distance)  
-                Use PID loop to activate left drivetrain until robot has turned 90 degrees (-90 degrees for  
-                Set right and left drivetrain to 1 for 3 feet  
-                Use PID loop to activate right drivetrain until robot has turned -90 degrees  
-                Set right and left drivetrain to 1 for 
+                Use PID loop to activate left drivetrain until robot has turned 90 degrees (-90 degrees for red team)  
+                Set right and left drivetrain to 1 for 6 feet  
+                Use PID loop to activate right drivetrain until robot has turned -90 degrees (90 degrees for red team)  
+                Set right and left drivetrain to 1 for 45 feet
