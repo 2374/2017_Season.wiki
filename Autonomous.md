@@ -15,8 +15,14 @@ Center Position
                 Set belt motor to -quarter power until distance is 0
             When horizontal distance between gear and peg is 0  
                 Use camera to determine distance from robot to target  
-                Use PID loop to activate left and right drivetrain until the distance is 0  
-                Use open grabber command to release gear
+                Use PID loop to activate left and right drivetrain until the distance is 0
+                    If pressure plate is activated    
+                        Use open grabber command to release gear
+                    If pressure plate is inactive  
+                        Set left and right drivetrain to -0.5 for 2 inches  
+                        Set belt motor to quarter power for 1 inch  
+                        Set left and right drivetrain to 0.5 for 2 inches  
+                        If pressure plate inactive repeat above 3 lines else move on to next line
                 Set right and left drivetrain to -1 for 2 feet (use encoder counts to measure distance)  
                 Use PID loop to activate left drivetrain until robot has turned 90 degrees (-90 degrees for red team)  
                 Set right and left drivetrain to 1 for 6 feet  
