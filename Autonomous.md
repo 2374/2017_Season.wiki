@@ -27,10 +27,10 @@ ALL NUMBERS HERE ARE PLACEHOLDERS
                 Use PID loop to activate left drivetrain until robot has turned 90 degrees (-90 degrees for red team)  
                 Set right and left drivetrain to 1 for 6 feet  
                 Use PID loop to activate right drivetrain until robot has turned -90 degrees (90 degrees for red team)  
-                Set right and left drivetrain to 1 for 45 feet
+                Set right and left drivetrain to 1 (drive to the end of the field).
 
 ####Right
-    Drive forwards 6.5 feet.
+    Drive forwards x feet.
     Turn -60 degrees.
     If right area is larger than left area
         Use PID loop to activate right drivetrain until the right and left areas are equal
@@ -56,11 +56,11 @@ ALL NUMBERS HERE ARE PLACEHOLDERS
                         If pressure plate inactive repeat above 3 lines else move on to next line
         Set left and right drivetrain to -1 for 3 feet
         Move back to zero degrees
-        Set left and right drivetrain to 1 for 45 feet.
+        Set left and right drivetrain to 1 (drive to the end of the field).
 
 
 ####Left
-    Drive forwards 6.5 feet.
+    Drive forwards x feet.
     Turn 60 degrees.
     If right area is larger than left area
         Use PID loop to activate right drivetrain until the right and left areas are equal
@@ -86,4 +86,4 @@ ALL NUMBERS HERE ARE PLACEHOLDERS
                         If pressure plate inactive repeat above 3 lines else move on to next line
         Set left and right drivetrain to -1 for 3 feet
         Move back to zero degrees
-        Set left and right drivetrain to 1 for 45 feet.
+        Set left and right drivetrain to 1 (drive to the end of the field).
