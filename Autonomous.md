@@ -31,7 +31,7 @@ ALL NUMBERS HERE ARE PLACEHOLDERS
 
 ####Right
     Drive forwards 6.5 feet.
-    Turn -45 degrees.
+    Turn -60 degrees.
     If right area is larger than left area
         Use PID loop to activate right drivetrain until the right and left areas are equal
     If left area is larger than right area
@@ -61,7 +61,7 @@ ALL NUMBERS HERE ARE PLACEHOLDERS
 
 ####Left
     Drive forwards 6.5 feet.
-    Turn 45 degrees.
+    Turn 60 degrees.
     If right area is larger than left area
         Use PID loop to activate right drivetrain until the right and left areas are equal
     If left area is larger than right area
