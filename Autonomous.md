@@ -23,6 +23,7 @@ ALL NUMBERS HERE ARE PLACEHOLDERS
                         Set belt motor to quarter power for 1 inch  
                         Set left and right drivetrain to 0.5 for 2 inches  
                         If pressure plate inactive repeat above 3 lines else move on to next line
+                Center belt  
                 Set right and left drivetrain to -1 for 2 feet (use encoder counts to measure distance)  
                 Use PID loop to activate left drivetrain until robot has turned 90 degrees (-90 degrees for red team)  
                 Set right and left drivetrain to 1 for 6 feet  
@@ -54,6 +55,7 @@ ALL NUMBERS HERE ARE PLACEHOLDERS
                         Set belt motor to quarter power for 1 inch  
                         Set left and right drivetrain to 0.5 for 2 inches  
                         If pressure plate inactive repeat above 3 lines else move on to next line
+        Center belt  
         Set left and right drivetrain to -1 for 3 feet
         Move back to zero degrees
         Set left and right drivetrain to 1 (drive to the end of the field).
@@ -84,6 +86,7 @@ ALL NUMBERS HERE ARE PLACEHOLDERS
                         Set belt motor to quarter power for 1 inch  
                         Set left and right drivetrain to 0.5 for 2 inches  
                         If pressure plate inactive repeat above 3 lines else move on to next line
+        Center belt  
         Set left and right drivetrain to -1 for 3 feet
         Move back to zero degrees
         Set left and right drivetrain to 1 (drive to the end of the field).
