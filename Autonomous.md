@@ -1,4 +1,19 @@
-ALL NUMBERS HERE ARE PLACEHOLDERS  
+ALL NUMBERS HERE ARE PLACEHOLDERS
+
+####Auto Commands (for left/right approaches)    
+    DriveToPoint(p)  
+    TurnToDegree(d)  
+    Execute following loop until we are within i inches of target:  
+        CorrectForAngle() [to be written]  
+        DriveToPoint(drive forwards x inches)  
+    CenterBelt() [this command will need to be changed if camera is off-center]  
+    DriveStraightWithVision()  
+    OpenGrabber() [this command may need to changed due to mechanical issues]  
+    DriveToPoint(p2) [drive backwards a couple feet]  
+    TurnToDegree(0) [turn back to our initial angle]  
+    DriveToPoint(p3) [drive to end of the field]  
+    CloseGrabber()  
+    MoveBeltToPoint(0) [recenter the belt]  
 
 
 ####Center Position  
