@@ -8,7 +8,13 @@ ALL NUMBERS HERE ARE PLACEHOLDERS
         DriveToPoint(drive forwards x inches)  
     CenterBelt() [this command will need to be changed if camera is off-center]  
     DriveStraightWithVision()  
-    OpenGrabber() [this command may need to changed due to mechanical issues]  
+    If(!pressurePlateIsActive()) [to be written]  
+        DriveToPoint(drive backwards a couple inches)  
+        MoveBeltToPoint(an inch or so)  
+        DriveToPoint(driveforwards a couple inches)  
+        If(!pressurePlateIsActive()) repeat above 3 lines  
+        Else  
+             OpenGrabber() [this command may need to changed due to mechanical issues]  
     DriveToPoint(p2) [drive backwards a couple feet]  
     TurnToDegree(0) [turn back to our initial angle]  
     DriveToPoint(p3) [drive to end of the field]  
