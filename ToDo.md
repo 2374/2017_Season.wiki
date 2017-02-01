@@ -7,11 +7,6 @@ See if magnetic encoders can be connected w/o CAN
 See if the 4 corner of the target is really necessary because the height stays a constant
 
 Drivetrain:
-Make sure mechanicalSee if the magnetic encoders can be connected without CAN
-
-See if the four corner of the target is really necessary because the height always stays a constant.
-
-Drivetrain:
 Make sure mechanical is getting the peg with vision targets built.
 
 Find the constant to convert encoder counts to inches.
